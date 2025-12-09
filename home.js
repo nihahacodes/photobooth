@@ -18,13 +18,13 @@ elements.canvas.width = WIDTH;
 elements.canvas.height = HEIGHT;
 
 // Move video to bottom half
-const moveVideoToBottom = () => {
+const moveVideoToBottom = i => {
   const { video } = elements;
   video.style.display = 'block';
-  video.style.top = `${HALF}px`;
+  video.style.top = i === 0 ? '0' : '50%';
   video.style.left = '0';
   video.style.width = '100%';
-  video.style.height = `${HALF}px`;
+  video.style.height = '50%';
 };
 
 // Countdown
@@ -150,3 +150,4 @@ const initPhotoBooth = () => {
 };
 
 initPhotoBooth();
+
