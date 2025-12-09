@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camera</title>
+
+</head>
+<body>
+  <link rel="stylesheet" href="style.css" />
+    <img src="heading.png" alt="Logo" class="photobooth-logo">
+  <div class="photobooth-container" id="booth">
+   
+    <div class="bubble-container"></div>
+    <div class="countdown-timer">3</div>
+    <canvas id="finalCanvas" width="1176" height="1470"></canvas>
+    <video id="liveVideo" autoplay playsinline muted></video>
+    <img class="frame-overlay" />
+  </div>
+
+  <div class="controls">
+    <button id="takePhoto">Capture</button>
+    <button id="downloadBtn">Print</button>
+  </div>
+
+  <script src="home.js"></script>
+ 
+</body>
+</html>
